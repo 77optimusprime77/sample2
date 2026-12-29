@@ -1,0 +1,31 @@
+/* Cafe name, search box and category tabs */
+header,
+.wrap {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px;
+}
+.top {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--gold);
+}
+.top input {
+  max-width: 300px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 14px 2px 2px;
+}
+.tabs button {
+  white-space: nowrap;
+  transition:
+    background 0.25s,
+    transform 0.2s;
+}

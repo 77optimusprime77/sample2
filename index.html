@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peach &amp; Bean Cafe</title>
+<meta name="claude:search" content="A cafe ordering app with a searchable food menu, add-on customisation, a live bill with GST and tip, a demo payment screen and a downloadable receipt. Peach and espresso colours.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/bill.css">
+<link rel="stylesheet" href="css/popup.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header>
+  <div class="top"><h1>🍑 Peach &amp; Bean Cafe</h1><input id="q" type="search" placeholder="Search the menu" aria-label="Search the menu"></div>
+  <nav class="tabs" id="tabs"></nav>
+</header>
+<div class="wrap">
+  <main id="grid"></main>
+  <aside id="bill"></aside>
+</div>
+<button id="bar" class="main"></button>
+<dialog id="dlg"></dialog>
+<!-- Keep this order: later files use the earlier ones -->
+<script src="js/data/menu-data.js"></script>
+<script src="js/core/helpers.js"></script>
+<script src="js/core/state.js"></script>
+<script src="js/features/menu.js"></script>
+<script src="js/features/bill.js"></script>
+<script src="js/features/popup.js"></script>
+<script src="js/features/addons.js"></script>
+<script src="js/features/payment.js"></script>
+<script src="js/features/receipt.js"></script>
+<script src="js/events.js"></script>
+<script src="js/animations/setup.js"></script>
+<script src="js/animations/menu.js"></script>
+<script src="js/animations/cart.js"></script>
+<script src="js/animations/confetti-ripple.js"></script>
+<script src="js/animations/payment.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

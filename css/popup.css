@@ -1,0 +1,52 @@
+/* Add-ons, payment and confirmation windows */
+dialog {
+  width: min(440px, 94vw);
+  max-height: 90vh;
+  border-radius: 22px;
+  background: #fffcfa;
+  color: var(--ink);
+  padding: 20px;
+  border: 1px solid var(--line);
+  box-shadow: 0 30px 70px #3d2b1f33;
+}
+dialog::backdrop {
+  background: #3d2b1f40;
+  backdrop-filter: blur(4px);
+}
+label.opt {
+  display: flex;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.stack > * {
+  margin-top: 10px;
+}
+.qr {
+  width: 120px;
+  height: 120px;
+  margin: auto;
+  border: 8px solid #fff;
+  background: repeating-conic-gradient(#3d2b1f 0 25%, #fff 0 50%) 0 0/22px 22px;
+}
+.spin {
+  width: 54px;
+  height: 54px;
+  margin: 30px auto;
+  border: 6px solid var(--line);
+  border-top-color: var(--coral);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+.done {
+  text-align: center;
+}
+.done > b {
+  display: block;
+  font-size: 48px;
+  animation: pop 0.6s;
+}
+#err {
+  color: #c0392b;
+  min-height: 1.4em;
+}

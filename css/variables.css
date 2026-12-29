@@ -1,0 +1,12 @@
+/* Colours: change the theme here */
+:root {
+  color-scheme: light;
+  --bg: #fff9f5;
+  --soft: #fdf1ea;
+  --card: #ffffff;
+  --ink: #3d2b1f;
+  --mute: #7d675b;
+  --coral: #a85c43;
+  --line: #efe0d6;
+  --gold: #c9a46a;
+}

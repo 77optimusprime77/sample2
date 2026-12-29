@@ -1,0 +1,42 @@
+/* Page columns and food cards */
+.wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 20px;
+  align-items: start;
+  padding-top: 0;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+}
+.item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 2px 10px #7a4a300a;
+  transition: 0.2s;
+}
+.item:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: 0 16px 32px #7a4a301a;
+}
+.item p {
+  margin: 0;
+  color: var(--mute);
+  font-size: 13px;
+  flex: 1;
+}
+.pic {
+  font-size: 52px;
+  text-align: center;
+  background: radial-gradient(circle, #fff, var(--soft));
+  border-radius: 14px;
+  padding: 16px;
+}
